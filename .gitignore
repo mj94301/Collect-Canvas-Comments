@@ -1,0 +1,9 @@
+# Canvas access token: never publish
+canvas_token.txt
+
+# Exported comments contain student names and grades (FERPA)
+*.csv
+
+# Python clutter
+__pycache__/
+*.pyc
